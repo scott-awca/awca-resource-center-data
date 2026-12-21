@@ -1,7 +1,7 @@
 {
-  "version": 2,
-  "generatedAt": "2026-12-18T15:58:08-05:00",
-  "checkedAt": "2026-12-18T15:58:08-05:00",
+  "version": 3,
+  "generatedAt": "2026-12-21T08:35:52-05:00",
+  "checkedAt": "2026-12-21T08:35:52-05:00",
   "items": [
     {
       "openAt": "2026-12-21T09:00:00-05:00",
@@ -118,21 +118,6 @@
     {
       "openAt": null,
       "deadline": null,
-      "id": "piazza-72-lake-avenue",
-      "type": "opening",
-      "property": "72 Lake Avenue",
-      "town": "Midland Park",
-      "county": "Bergen",
-      "whoEn": "All",
-      "whoKo": "전체",
-      "applyUrl": "https://www.piazzanj.com/project_category/featured-property/",
-      "source": "Piazza & Associates",
-      "sourceUrl": "https://www.piazzanj.com/project_category/featured-property/",
-      "checkedAt": "2026-12-18T15:58:08-05:00"
-    },
-    {
-      "openAt": null,
-      "deadline": null,
       "id": "habc-emerson-veteran-supportive-housing",
       "type": "opening",
       "property": "Emerson Veteran Supportive Housing",
@@ -199,14 +184,14 @@
     {
       "name": "HABC",
       "status": "ok",
-      "checkedAt": "2026-12-18T15:58:08-05:00",
-      "note": "Apply page checked live Dec 18, 2026: Fairview Gardens opening Dec 21, 2026 9:00am; Emerson Veteran, Hasbrouck Heights Senior, Lehmann Gardens, Franklin Villa waitlists open; Franklin Heights gone."
+      "checkedAt": "2026-12-21T08:35:52-05:00",
+      "note": "Apply page checked live Dec 21, 2026: Fairview Gardens still reads opening 12/21/2026 9:00am - 12/23/2027 closing 11:59pm (suspected typo); official HABC notice confirms pre-applications Dec 21, 2026 9:00am through Dec 22, 2026 11:59pm, so feed deadline unchanged. Emerson Veteran, Hasbrouck Heights Senior, Lehmann Gardens, Franklin Villa waitlists still listed."
     },
     {
       "name": "Piazza & Associates",
       "status": "ok",
-      "checkedAt": "2026-12-18T15:58:08-05:00",
-      "note": "Featured Property page checked live Dec 18, 2026: The Monarch (East Rutherford) newly posted Dec 18, random selection deadline Feb 2, 2027 1:00pm; 72 Lake Avenue active marketing."
+      "checkedAt": "2026-12-21T08:35:52-05:00",
+      "note": "Featured Property page and property pages checked live Dec 21, 2026: The Monarch (East Rutherford) random-selection deadline Feb 2, 2027 1:00pm unchanged. 72 Lake Avenue removed: its property page states random selection for preliminary applications received on or before Nov 11, 2026 1:00pm, long expired."
     },
     {
       "name": "Bergen County Navigator Notes (Dec 2026)",
@@ -217,13 +202,13 @@
     {
       "name": "AHNJ",
       "status": "could-not-check",
-      "checkedAt": "2026-12-18T15:58:08-05:00",
-      "note": "JS/Salesforce-backed with robot-check screen; no AHNJ items in this feed."
+      "checkedAt": "2026-12-21T08:35:52-05:00",
+      "note": "No AHNJ Bergen listing found via search Dec 21, 2026; AHNJ site not directly checked (previously JS/Salesforce robot-check). No AHNJ items in this feed."
     },
     {
       "name": "NJHRC",
       "status": "not-checked",
-      "checkedAt": "2026-12-18T15:58:08-05:00",
+      "checkedAt": "2026-12-21T08:35:52-05:00",
       "note": "Searchable portal; not checked this run."
     }
   ]

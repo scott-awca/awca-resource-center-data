@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18",
+  "generatedAt": "2026-12-21",
   "states": [
     {
       "code": "NJ",
@@ -283,17 +283,17 @@
           "yearRound": false
         },
         {
-          "basis": "2027 plan year, HealthCare.gov / CMS",
-          "closeDate": "2027-01-15",
-          "deadline": "2027-01-15",
+          "basis": "2027 plan year, HealthCare.gov / CMS (deadlines extended Dec 2026)",
+          "closeDate": "2027-01-31",
+          "deadline": "2027-01-31",
           "id": "tx-aca",
           "nameEn": "HealthCare.gov — ACA Marketplace",
           "nameKo": "건강보험 오픈 등록 (HealthCare.gov)",
           "officialUrl": "https://www.healthcare.gov/",
           "openDate": "2026-11-01",
           "resourceSlug": null,
-          "summaryEn": "Enroll in a 2027 health plan on HealthCare.gov; enroll by Dec 15, 2026 for coverage starting Jan 1, 2027.",
-          "summaryKo": "HealthCare.gov에서 2027년 건강보험 가입; 2027년 1월 1일 보장을 원하면 2026년 12월 15일까지 등록.",
+          "summaryEn": "Enroll in a 2027 health plan on HealthCare.gov; enroll by Dec 22, 2026 for coverage starting Jan 1, 2027. Open enrollment ends Jan 31, 2027.",
+          "summaryKo": "HealthCare.gov에서 2027년 건강보험 가입; 2027년 1월 1일 보장을 원하면 2026년 12월 22일까지 등록. 오픈 등록은 2027년 1월 31일 마감.",
           "verified": true,
           "yearRound": false
         }
@@ -365,7 +365,7 @@
           "yearRound": false
         },
         {
-          "basis": "2027 plan year, Georgia Access",
+          "basis": "2027 plan year, Georgia Access (Jan 1 coverage deadline extended to Dec 22, 2026)",
           "closeDate": "2027-01-15",
           "deadline": "2027-01-15",
           "id": "ga-aca",
@@ -374,8 +374,8 @@
           "officialUrl": "https://georgiaaccess.gov/",
           "openDate": "2026-11-01",
           "resourceSlug": null,
-          "summaryEn": "Enroll in a 2027 health plan on Georgia Access; enroll by Dec 15, 2026 for coverage starting Jan 1, 2027.",
-          "summaryKo": "Georgia Access에서 2027년 건강보험 가입; 2027년 1월 1일 보장을 원하면 2026년 12월 15일까지 등록.",
+          "summaryEn": "Enroll in a 2027 health plan on Georgia Access; enroll by Dec 22, 2026 for coverage starting Jan 1, 2027. Open enrollment ends Jan 15, 2027.",
+          "summaryKo": "Georgia Access에서 2027년 건강보험 가입; 2027년 1월 1일 보장을 원하면 2026년 12월 22일까지 등록. 오픈 등록은 2027년 1월 15일 마감.",
           "verified": true,
           "yearRound": false
         }
@@ -417,7 +417,7 @@
           "yearRound": false
         },
         {
-          "basis": "2027 plan year, Pennie (PA Health Insurance Exchange Authority)",
+          "basis": "2027 plan year, Pennie (PA Health Insurance Exchange Authority; Jan 1 coverage deadline extended to Dec 22, 2026)",
           "closeDate": "2027-01-15",
           "deadline": "2027-01-15",
           "id": "pa-aca",
@@ -426,8 +426,8 @@
           "officialUrl": "https://pennie.com/",
           "openDate": "2026-11-01",
           "resourceSlug": null,
-          "summaryEn": "Enroll in a 2027 health plan on Pennie; enroll by Dec 15, 2026 for coverage starting Jan 1, 2027.",
-          "summaryKo": "Pennie에서 2027년 건강보험 가입; 2027년 1월 1일 보장을 원하면 2026년 12월 15일까지 등록.",
+          "summaryEn": "Enroll in a 2027 health plan on Pennie; enroll by Dec 22, 2026 for coverage starting Jan 1, 2027. Open enrollment ends Jan 15, 2027.",
+          "summaryKo": "Pennie에서 2027년 건강보험 가입; 2027년 1월 1일 보장을 원하면 2026년 12월 22일까지 등록. 오픈 등록은 2027년 1월 15일 마감.",
           "verified": true,
           "yearRound": false
         }
@@ -486,5 +486,5 @@
       ]
     }
   ],
-  "version": 2
+  "version": 3
 }
