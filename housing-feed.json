@@ -1,24 +1,8 @@
 {
-  "version": 4,
-  "generatedAt": "2026-12-23T08:34:20-05:00",
-  "checkedAt": "2026-12-23T08:34:20-05:00",
+  "version": 5,
+  "generatedAt": "2026-12-23T11:27:58-05:00",
+  "checkedAt": "2026-12-23T11:27:58-05:00",
   "items": [
-    {
-      "openAt": "2026-12-21T09:00:00-05:00",
-      "deadline": "2026-12-22T23:59:00-05:00",
-      "id": "habc-fairview-gardens-2026-12",
-      "type": "closing",
-      "property": "Fairview Gardens",
-      "town": "Fairview",
-      "county": "Bergen",
-      "whoEn": "All",
-      "whoKo": "전체",
-      "units": "9 units, studio–3BR, project-based Section 8; income caps $48,700 (1 person)–$80,700 (6 people)",
-      "applyUrl": "https://habcnj.org/applynow",
-      "source": "HABC",
-      "sourceUrl": "https://habcnj.org/apply_for_housing/index.php",
-      "checkedAt": "2026-12-23T08:34:20-05:00"
-    },
     {
       "openAt": null,
       "deadline": "2027-02-02T13:00:00-05:00",
