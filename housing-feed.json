@@ -1,7 +1,7 @@
 {
-  "version": 5,
-  "generatedAt": "2026-12-23T11:27:58-05:00",
-  "checkedAt": "2026-12-23T11:27:58-05:00",
+  "version": 6,
+  "generatedAt": "2026-12-28T11:52:11-05:00",
+  "checkedAt": "2026-12-28T11:52:11-05:00",
   "items": [
     {
       "openAt": null,
@@ -17,7 +17,9 @@
       "applyUrl": "https://www.piazzanj.com/property/the-monarch/",
       "source": "Piazza & Associates",
       "sourceUrl": "https://www.piazzanj.com/property/the-monarch/",
-      "checkedAt": "2026-12-18T15:58:08-05:00"
+      "checkedAt": "2026-12-18T15:58:08-05:00",
+      "townKo": "이스트 러더포드",
+      "unitsKo": "어포더블 아파트 32세대, 1–3베드룸; 무작위 추첨, Region 1 우대"
     },
     {
       "openAt": null,
@@ -33,7 +35,9 @@
       "applyUrl": "https://shareridgewood.org/apply/",
       "source": "Bergen County Navigator Notes (Dec 2026)",
       "sourceUrl": "https://shareridgewood.org/apply/",
-      "checkedAt": "2026-12-18T15:58:08-05:00"
+      "checkedAt": "2026-12-18T15:58:08-05:00",
+      "townKo": "릿지우드",
+      "unitsKo": "쉐어 하우징; 개인실 월 $1,830 (식사·공과금·인터넷 포함)"
     },
     {
       "openAt": null,
@@ -49,7 +53,9 @@
       "applyUrl": "https://www.phaweb.com/portals/onlineApplication/1478",
       "source": "Bergen County Navigator Notes (Dec 2026)",
       "sourceUrl": "https://www.phaweb.com/portals/onlineApplication/1478",
-      "checkedAt": "2026-12-08T12:00:00-05:00"
+      "checkedAt": "2026-12-08T12:00:00-05:00",
+      "townKo": "클리프사이드 파크",
+      "unitsKo": "스튜디오 25건 + 2베드룸 75건 신청 접수까지 대기자 명단 접수 중"
     },
     {
       "openAt": null,
@@ -65,7 +71,9 @@
       "applyUrl": "https://myemail.constantcontact.com/HOUSING-HOT-TOPIC--Another-NEW-Fort-Lee-affordable-housing.html?soid=1129542262596&aid=MUQez2i73Hg",
       "source": "Bergen County Navigator Notes (Dec 2026)",
       "sourceUrl": "https://myemail.constantcontact.com/HOUSING-HOT-TOPIC--Another-NEW-Fort-Lee-affordable-housing.html?soid=1129542262596&aid=MUQez2i73Hg",
-      "checkedAt": "2026-12-08T12:00:00-05:00"
+      "checkedAt": "2026-12-08T12:00:00-05:00",
+      "townKo": "포트 리",
+      "unitsKo": "어포더블 아파트 22세대, 스튜디오/1/2/3베드룸; 대기자 명단, 추첨일 미정"
     },
     {
       "openAt": null,
@@ -81,7 +89,9 @@
       "applyUrl": "https://forms.cloud.microsoft/r/XNBrbAS9jd",
       "source": "Bergen County Navigator Notes (Dec 2026)",
       "sourceUrl": "https://www.closterboro.com/page/affordable-housing-information",
-      "checkedAt": "2026-12-08T12:00:00-05:00"
+      "checkedAt": "2026-12-08T12:00:00-05:00",
+      "townKo": "클로스터",
+      "unitsKo": "어포더블 아파트 35세대; 접수 순서대로 대기자 명단"
     },
     {
       "openAt": null,
@@ -97,7 +107,9 @@
       "applyUrl": "http://www.ospreypointapartments.com/",
       "source": "Bergen County Navigator Notes (Dec 2026)",
       "sourceUrl": "http://www.ospreypointapartments.com/",
-      "checkedAt": "2026-12-18T15:58:08-05:00"
+      "checkedAt": "2026-12-18T15:58:08-05:00",
+      "townKo": "리틀 페리",
+      "unitsKo": "85세대, 1–2베드룸; 대기자 명단 접수 중"
     },
     {
       "openAt": null,
@@ -113,7 +125,9 @@
       "applyUrl": "https://habcnj.org/apply_for_housing/index.php",
       "source": "HABC",
       "sourceUrl": "https://habcnj.org/apply_for_housing/index.php",
-      "checkedAt": "2026-12-18T15:58:08-05:00"
+      "checkedAt": "2026-12-18T15:58:08-05:00",
+      "townKo": "에머슨",
+      "unitsKo": "장애 재향군인용 14세대"
     },
     {
       "openAt": null,
@@ -129,7 +143,9 @@
       "applyUrl": "https://habcnj.org/apply_for_housing/index.php",
       "source": "HABC",
       "sourceUrl": "https://habcnj.org/apply_for_housing/index.php",
-      "checkedAt": "2026-12-18T15:58:08-05:00"
+      "checkedAt": "2026-12-18T15:58:08-05:00",
+      "townKo": "해즈브룩 하이츠",
+      "unitsKo": "2층 시니어 단지, 62세 이상"
     },
     {
       "openAt": null,
@@ -145,7 +161,9 @@
       "applyUrl": "https://habcnj.org/apply_for_housing/index.php",
       "source": "HABC",
       "sourceUrl": "https://habcnj.org/apply_for_housing/index.php",
-      "checkedAt": "2026-12-18T15:58:08-05:00"
+      "checkedAt": "2026-12-18T15:58:08-05:00",
+      "townKo": "파크 릿지",
+      "unitsKo": "1베드룸 31세대; 2베드룸 4세대"
     },
     {
       "openAt": null,
@@ -161,7 +179,9 @@
       "applyUrl": "https://habcnj.org/apply_for_housing/index.php",
       "source": "HABC",
       "sourceUrl": "https://habcnj.org/apply_for_housing/index.php",
-      "checkedAt": "2026-12-18T15:58:08-05:00"
+      "checkedAt": "2026-12-18T15:58:08-05:00",
+      "townKo": "노스베일",
+      "unitsKo": "1베드룸 8세대"
     }
   ],
   "sources": [
